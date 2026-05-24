@@ -1,0 +1,12 @@
+[Unit]
+Description=Power on TV over HDMI-CEC at boot (with retries)
+After=multi-user.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/tv-on-cec.sh
+TimeoutStartSec=90
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
